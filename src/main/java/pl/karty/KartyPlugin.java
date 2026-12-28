@@ -203,3 +203,11 @@ public class KartyPlugin extends JavaPlugin implements Listener {
         karty.forEach(k -> p.getInventory().addItem(k).values()
                 .forEach(i -> p.getWorld().dropItem(p.getLocation(), i)));
     }
+    @EventHandler public void wyjscie(PlayerQuitEvent e) { wydaj(e.getPlayer()); }
+
+    @EventHandler public void stawianie(BlockPlaceEvent e) {
+        ItemStack it = e.getItemInHand();
+        if (it.hasItemMeta() && it.getItemMeta().getPersistentDataContainer().has(kartaKey)) e.setCancelled(true);
+    }
+}
+    
