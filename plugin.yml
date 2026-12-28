@@ -1,0 +1,8 @@
+name: KartyTworcow
+version: '1.0'
+main: pl.karty.KartyPlugin
+api-version: '1.21'
+commands:
+  karty:
+    description: Daje paczke kart
+    permission: karty.daj
