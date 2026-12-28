@@ -1,0 +1,113 @@
+obrot-glowy: 0
+szanse:
+  ZWYKLA: 55
+  RZADKA: 28
+  EPICKA: 12
+  LEGENDARNA: 5
+
+tworcy:
+  - nazwa: "Kapilot"
+    nick: "Kapilot"
+    rzadkosc: ZWYKLA
+    opis: "Karta twórcy"
+    model: 1001
+  - nazwa: "Mantis"
+    nick: "Mantis"
+    rzadkosc: ZWYKLA
+    opis: "Karta twórcy"
+    model: 1002
+  - nazwa: "X-Feld"
+    nick: "XFeld"
+    rzadkosc: ZWYKLA
+    opis: "Karta twórcy"
+    model: 1003
+  - nazwa: "Nerumi"
+    nick: "Nerumi"
+    rzadkosc: ZWYKLA
+    opis: "Karta twórcy"
+    model: 1004
+  - nazwa: "Trampek"
+    nick: "Trampek"
+    rzadkosc: ZWYKLA
+    opis: "Karta twórcy"
+    model: 1005
+  - nazwa: "Dravius"
+    nick: "Dravius"
+    rzadkosc: RZADKA
+    opis: "Karta twórcy"
+    model: 1006
+  - nazwa: "Jam Jest Jakub"
+    nick: "JamJestJakub"
+    rzadkosc: RZADKA
+    opis: "Karta twórcy"
+    model: 1007
+  - nazwa: "cpotworek"
+    nick: "cpotworek"
+    rzadkosc: RZADKA
+    opis: "Karta twórcy"
+    model: 1008
+  - nazwa: "Czaju"
+    nick: "Czaju"
+    rzadkosc: RZADKA
+    opis: "Karta twórcy"
+    model: 1009
+  - nazwa: "Zeftis"
+    nick: "Zeftis"
+    rzadkosc: EPICKA
+    opis: "Karta twórcy"
+    model: 1010
+  - nazwa: "Polu"
+    nick: "Polu"
+    rzadkosc: EPICKA
+    opis: "Karta twórcy"
+    model: 1011
+  - nazwa: "LCDX"
+    nick: "LCDX"
+    rzadkosc: EPICKA
+    opis: "Karta twórcy"
+    model: 1012
+  - nazwa: "Klarfild"
+    nick: "Klarfild"
+    rzadkosc: EPICKA
+    opis: "Karta twórcy"
+    model: 1013
+  - nazwa: "Assasniek"
+    nick: "Assasniek"
+    rzadkosc: EPICKA
+    opis: "Karta twórcy"
+    model: 1014
+  - nazwa: "Dexsi"
+    nick: "Dexsi"
+    rzadkosc: LEGENDARNA
+    opis: "Karta twórcy"
+    model: 1015
+  - nazwa: "Dranhis"
+    nick: "Dranhis"
+    rzadkosc: LEGENDARNA
+    opis: "Karta twórcy"
+    model: 1016
+  - nazwa: "xDeusz"
+    nick: "xDeusz"
+    rzadkosc: LEGENDARNA
+    opis: "Karta twórcy"
+    model: 1017
+  - nazwa: "Babcia Marysia"
+    nick: "BabciaMarysia"
+    rzadkosc: LEGENDARNA
+    opis: "Karta twórcy"
+    model: 1018
+  - nazwa: "Staffson"
+    nick: "Staffson"
+    rzadkosc: LEGENDARNA
+    opis: "Karta twórcy"
+    model: 1019
+  - nazwa: "Piter"
+    nick: "Piter"
+    rzadkosc: LEGENDARNA
+    opis: "Karta twórcy"
+    model: 1020
+  - nazwa: "Sagi"
+    nick: "Sagi"
+    rzadkosc: LEGENDARNA
+    opis: "Karta twórcy"
+    model: 1021
